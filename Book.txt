@@ -1,0 +1,10 @@
+VMI|virat|800|800
+face|ruskin|800|800
+dark|Ruskin Bond|800|800
+Harry Porter|Jk Rowling|123|900
+Wings of Fire|APJ Abdul kalam|900|1000
+Ahimsa|Supriya Kelkar|345|700
+Maths II|RD sharma|900|1000
+Maths XII|RD sharma|1000|1200
+Maths XI|RD sharma|900|1000
+Maths|Rd sharma|500|900
